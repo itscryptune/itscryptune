@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+I like building things and learning along the way.
+
+<img width="800" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=78000&api_domain=hackatime.hackclub.com&theme=transparent&custom_title=Hackatime+Activity&layout=compact&langs_count=8&hide_border=true" alt="Hackatime Stats">
+
+<img width="800" src="https://heatmap.shymike.dev/?id=78000&timezone=Asia/Kolkata" alt="Coding Heatmap">
+
+
+
 <!--
 **itscryptune/itscryptune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
