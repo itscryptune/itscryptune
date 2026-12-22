@@ -5,11 +5,11 @@
 ![Lapse Time](https://img.shields.io/badge/Lapse%20Time-78h%2057m-8250df?style=flat)
 ![Profile Views](https://komarev.com/ghpvc/?username=itscryptune&color=grey&style=flat)
 
-
+<center></center>
 <img width="800" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=78000&api_domain=hackatime.hackclub.com&theme=transparent&custom_title=Hackatime+Activity&layout=compact&langs_count=8&hide_border=true" alt="Hackatime Stats">
 
 <img width="800" src="https://heatmap.shymike.dev/?id=78000&timezone=Asia/Kolkata" alt="Coding Heatmap">
-
+</center>
 
 
 <!--
